@@ -4,7 +4,8 @@
       <h1>Our Partners</h1>
       <div class="subtitle">
         DIT collaborates with community, industry, and faith-based organizations
-        to expand technology education and workforce  for underserved youth and young adults.
+        to expand technology education and workforce for underserved youth and
+        young adults.
       </div>
 
       <div class="partners-grid">
@@ -64,19 +65,18 @@ useHead({
 });
 
 const partners: Partner[] = [
- 
-  {
-    tag: "Industry Partner",
-    name: "3i Premier MSP – Wyom",
-    type: "Managed Service Provider (MSP) & Hiring Partner",
-    desc:
-      "3i Premier MSP partners with DIT to connect program completers to real-world IT " +
-      "and AI roles, providing a direct pipeline from training to employment in " +
-      "helpdesk, systems administration, and AI-assisted support.",
-    focus:
-      "Work-based learning, part-time placements, helpdesk and SysAdmin roles, " +
-      "long-term workforce pipelines for DIT graduates.",
-  },
+  // {
+  //   tag: "Industry Partner",
+  //   name: "3i Premier MSP – Wyom",
+  //   type: "Managed Service Provider (MSP) & Hiring Partner",
+  //   desc:
+  //     "3i Premier MSP partners with DIT to connect program completers to real-world IT " +
+  //     "and AI roles, providing a direct pipeline from training to employment in " +
+  //     "helpdesk, systems administration, and AI-assisted support.",
+  //   focus:
+  //     "Work-based learning, part-time placements, helpdesk and SysAdmin roles, " +
+  //     "long-term workforce pipelines for DIT graduates.",
+  // },
   {
     tag: "Faith-Based Partner",
     name: "The Ministries of Harvest Moon",
@@ -94,11 +94,13 @@ const partners: Partner[] = [
     tag: "Industry Partner",
     name: "DIT Digital Studios",
     type: "Production and Training Hub",
-    desc: "DIT Digital Studios is a  fully self-contained, web-based platform designed " +
-    "to serve as a production and training hub to capture, store and manage original content including podcasts, video tutorials" +
-     "and capstone projects",
-    focus: "Production and training hub for DIT's AI Essentials and Technology Programs.",
-  }
+    desc:
+      "DIT Digital Studios is a  fully self-contained, web-based platform designed " +
+      "to serve as a production and training hub to capture, store and manage original content including podcasts, video tutorials" +
+      "and capstone projects",
+    focus:
+      "Production and training hub for DIT's AI Essentials and Technology Programs.",
+  },
 ];
 
 const getTagClass = (tag: string): string => {
@@ -158,7 +160,9 @@ h1 {
   box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
   display: flex;
   flex-direction: column;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 
   &:hover {
     transform: translateY(-4px);

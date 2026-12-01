@@ -218,7 +218,7 @@
       </section>
 
       <!-- Student Services -->
-      <section class="dept">
+      <!-- <section class="dept">
         <div class="dept-header">
           <div class="dept-title">Human Resources</div>
           <div class="dept-note">
@@ -244,10 +244,10 @@
             </div>
           </div>
         </div>
-      </section>
+      </section> -->
 
       <!-- Student Services -->
-      <section class="dept">
+      <!-- <section class="dept">
         <div class="dept-header">
           <div class="dept-title">Student Services</div>
           <div class="dept-note">Student support and engagement.</div>
@@ -271,7 +271,7 @@
             </div>
           </div>
         </div>
-      </section>
+      </section> -->
 
       <!-- General Counsel -->
       <section class="dept">
