@@ -4,12 +4,12 @@
       <h1>Program Outcomes & Metrics</h1>
       <div class="subtitle">
         Annual and quarterly performance metrics for all DIT programs
-        (2024-2025)
+        (2024-2026)
       </div>
 
       <!-- Annual Summary Section -->
       <section class="metrics-section">
-        <h2 class="section-title">Annual Summary (2024-2025)</h2>
+        <h2 class="section-title">Annual Summary (2024-2026)</h2>
         <div class="metrics-grid">
           <div
             v-for="program in annualMetrics"
@@ -203,7 +203,7 @@
 
       <!-- Quarterly Metrics Section -->
       <section class="metrics-section">
-        <h2 class="section-title">Quarterly Breakdown (2024-2025)</h2>
+        <h2 class="section-title">Quarterly Breakdown (2024-2026)</h2>
         <div
           v-for="program in programs"
           :key="program"
@@ -378,7 +378,7 @@ const buildMetricsData = (): MetricRecord[] => {
       program,
       ageGroup,
       periodType: "Annual",
-      periodLabel: "2024-2025",
+      periodLabel: "2024-2026",
       quarter: null,
       studentsTrained: null,
       completions: null,
@@ -391,7 +391,7 @@ const buildMetricsData = (): MetricRecord[] => {
         program,
         ageGroup,
         periodType: "Quarterly",
-        periodLabel: `2024-2025 ${q}`,
+        periodLabel: `2024-2026 ${q}`,
         quarter: q,
         studentsTrained: null,
         completions: null,
@@ -415,6 +415,14 @@ const buildMetricsData = (): MetricRecord[] => {
     hdAnnual.placements = 4;
     hdAnnual.completionRate = 1.0; // 100%
     hdAnnual.placementRate = 0.4; // 40%
+  }
+
+  const aiEssentialsAnnual = records.find(
+    (r) => r.program === "AI Essentials" && r.periodType === "Annual",
+  );
+  if (aiEssentialsAnnual) {
+    aiEssentialsAnnual.studentsTrained = 15;
+    aiEssentialsAnnual.completions = 15;
   }
 
   return records;
@@ -538,7 +546,7 @@ const exportToCSV = () => {
   const blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
   const link = document.createElement("a");
   link.href = URL.createObjectURL(blob);
-  link.download = "DIT_Metrics_2024_2025.csv";
+  link.download = "DIT_Metrics_2024_2026.csv";
   link.click();
 };
 
@@ -547,7 +555,7 @@ const exportToJSON = () => {
   const blob = new Blob([jsonContent], { type: "application/json" });
   const link = document.createElement("a");
   link.href = URL.createObjectURL(blob);
-  link.download = "DIT_Metrics_2024_2025.json";
+  link.download = "DIT_Metrics_2024_2026.json";
   link.click();
 };
 </script>
