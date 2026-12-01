@@ -65,18 +65,18 @@ useHead({
 });
 
 const partners: Partner[] = [
-  // {
-  //   tag: "Industry Partner",
-  //   name: "3i Premier MSP – Wyom",
-  //   type: "Managed Service Provider (MSP) & Hiring Partner",
-  //   desc:
-  //     "3i Premier MSP partners with DIT to connect program completers to real-world IT " +
-  //     "and AI roles, providing a direct pipeline from training to employment in " +
-  //     "helpdesk, systems administration, and AI-assisted support.",
-  //   focus:
-  //     "Work-based learning, part-time placements, helpdesk and SysAdmin roles, " +
-  //     "long-term workforce pipelines for DIT graduates.",
-  // },
+  {
+    tag: "Industry Partner",
+    name: "DIT Talent Lens",
+    type: "Hiring Intelligence Platform",
+    desc:
+      "DIT Talent Lens AI gives recruiting teams, vocational admissions offices, and " +
+      "casting productions one place to select people from evidence — comparing claims " +
+      "to the rubric, reading behavioral signals, and scoring the whole pool together.",
+    focus:
+      "Hiring, admissions, and matchmaking workspaces, skill validation, " +
+      "behavioral analysis, and a shared talent matrix for selection decisions.",
+  },
   {
     tag: "Faith-Based Partner",
     name: "The Ministries of Harvest Moon",
