@@ -218,7 +218,7 @@
       </section>
 
       <!-- Student Services -->
-      <!-- <section class="dept">
+      <section class="dept">
         <div class="dept-header">
           <div class="dept-title">Human Resources</div>
           <div class="dept-note">
@@ -244,10 +244,10 @@
             </div>
           </div>
         </div>
-      </section> -->
+      </section>
 
       <!-- Student Services -->
-      <!-- <section class="dept">
+      <section class="dept">
         <div class="dept-header">
           <div class="dept-title">Student Services</div>
           <div class="dept-note">Student support and engagement.</div>
@@ -256,14 +256,14 @@
           <div class="card">
             <div class="avatar">
               <img
-                v-if="getAvatarImage('Venu')"
-                :src="getAvatarImage('Venu')"
-                alt="Student Services Coordinator"
+                v-if="getAvatarImage('Student Admissions')"
+                :src="getAvatarImage('Student Admissions')"
+                alt="Student Admissions"
                 class="avatar-img"
               />
-              <span v-else>VE</span>
+              <span v-else>SA</span>
             </div>
-            <div class="name">Venugopal GOVINDU</div>
+            <div class="name">Vacant</div>
             <div class="title">Student Admissions</div>
             <div class="bio">
               Oversees student enrollment processes, application reviews, and
@@ -271,7 +271,7 @@
             </div>
           </div>
         </div>
-      </section> -->
+      </section>
 
       <!-- General Counsel -->
       <section class="dept">
@@ -378,7 +378,6 @@ import vanessaImage from "@/assets/pngs/Vanessa.png";
 import babatundeImage from "@/assets/pngs/Babatunde.png";
 import obiImage from "@/assets/pngs/Obi.png";
 import daryl from "@/assets/pngs/Daryl.png";
-import venuImage from "@/assets/pngs/Venu.png";
 import keishaImage from "@/assets/pngs/keisha.png";
 useHead({
   title: "DIT Org Chart - Leadership & Departments",
@@ -392,7 +391,6 @@ const avatarImages: Record<string, string> = {
   Babatunde: babatundeImage,
   Obi: obiImage,
   Daryl: daryl,
-  Venu: venuImage,
   keisha: keishaImage,
   // Add more team members' images here as they become available
   // "Daryl Reynolds": darylImage,
