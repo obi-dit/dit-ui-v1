@@ -229,14 +229,14 @@
           <div class="card">
             <div class="avatar">
               <img
-                v-if="getAvatarImage('Venu')"
-                :src="getAvatarImage('Venu')"
+                v-if="getAvatarImage('Human Resources')"
+                :src="getAvatarImage('Human Resources')"
                 alt="Human Resources Coordinator"
                 class="avatar-img"
               />
-              <span v-else>VE</span>
+              <span v-else>HR</span>
             </div>
-            <div class="name">Venugopal GOVINDU</div>
+            <div class="name">Vacant</div>
             <div class="title">Director of Human Resources</div>
             <div class="bio">
               Manages recruitment, employee relations, benefits administration,
